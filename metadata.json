@@ -1,0 +1,6 @@
+{
+  "name": "For You — A 3D Bouquet",
+  "description": "An interactive romantic experience opening a wax-sealed paper envelope to reveal a sculpted 3D bouquet of roses and tulips in Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
